@@ -101,6 +101,11 @@ There is **no backend required**.
 
 This project is open-source. Use it, modify it, and improve it.
 
+
 ---
 
 Made with ❤️ for aviation and weather nerds.
+
+---
+
+The current code is outdated as i decided to close source this project. The code in the repo works but does not reflect the version that is currently running on https://metarlens.com
